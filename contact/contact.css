@@ -1,0 +1,153 @@
+/* Các quy tắc chiều cao theo yêu cầu của bạn */
+body {
+    height: auto;
+}
+main {
+    height: auto;
+    width: 100% !important;
+    padding:40px 0 0 0;
+}
+header {
+    height: 400px !important;
+    position: relative;
+}
+.contact-section h2 {
+    color: #e22424;
+    text-align: center;
+    font-weight: 700;
+    margin-top:100px;
+    margin-bottom: 10px;
+    margin-left:40px;
+}
+
+.contact-section .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    font-size: 16px;
+}
+
+/* Bố cục 2 cột chính (Info & Map) */
+.contact-content-single {
+    display:flex;
+    margin-left:50px;
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.info-column-main {
+    /* Cột thông tin chiếm khoảng 40% */
+    flex: 1.2; 
+    min-width: 200px ;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.map-container {
+    /* Cột bản đồ chiếm khoảng 60% */
+    margin-right: 30px;
+    margin-top:40px;
+    flex: 3; 
+    min-width: 300px; 
+    width:380px;
+    height: 480px; /* Chiều cao cố định cho bản đồ */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Định dạng các mục thông tin */
+.info-column-main h3 {
+    color: #e22424;
+    font-weight: 700;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #e2242420;
+    padding-bottom: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.contact-item i {
+    font-size: 24px;
+    color: #e22424;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.contact-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.contact-item p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.map-link {
+    color: #007bff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.map-link:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.social-links h4 {
+    color: #333;
+    margin-bottom: 15px;
+}
+.social-links div{
+    display:flex;
+    justify-content: center;
+}
+.social-links a {
+    font-size: 20px;
+    color: #333;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #e22424;
+}
+footer{
+    width:auto;
+    height:auto;
+}
+/* Media Query cho màn hình nhỏ */
+@media (max-width: 768px) {
+    .contact-content-single {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .info-column-main {
+        padding: 20px;
+    }
+    .map-container {
+        height: 300px; /* Giảm chiều cao bản đồ trên mobile */
+    }
+}

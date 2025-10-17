@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dịch Vụ - Xe Hơi Nhỏ</title>
+  <meta name="description" content="Quản lý và giao nhận xe với showroom">
+  <link rel="icon" type="image/x-icon" href="../../Assets/image/logoxe.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../product/product.css">
+  <link rel="stylesheet" href="../header.css">
+  <link rel="stylesheet" href="../main.css">
+  <link rel="stylesheet" href="service.css">
+
+
+</head>
+<body>
+  <header class="overplay">
+    <img src="../../Assets/image/logoxe.jpg" alt="Logo xe hơi nhỏ">
+    <nav class="tab">
+      <a href="../../index.html" class="contact-line ">
+        <i class="fa-solid fa-house"></i>
+        Trang chủ
+      </a>
+      <a href="/product/product.html" class="contact-line ">
+        <i class="fa-solid fa-car"></i>
+        Sản phẩm
+      </a>
+      <a href="/service/service.html" class="contact-line ">
+        <i class="fa-solid fa-user-tie"></i>
+        Dịch vụ
+      </a>
+      <a href="/contact/contact.html" class="contact-line ">
+        <i class="fa-solid fa-phone"></i>
+        Liên hệ
+      </a>
+    </nav>
+    <div>
+      <h1>Dịch Vụ</h1>
+      <p>Quản Lí Mua Bán Xe</p>
+    </div>
+  </header>
+  <main>
+    <section class="service-content">
+        <article class="form-column">
+            <div class="form-container form-service">
+            <h2>GIAO XE CHO SHOWROOM</h2>
+            <form action="#" method="POST" enctype="multipart/form-data">
+                
+            <div class="form-group">
+                <label for="full-name">Họ và Tên:</label> 
+                <input type="text" id="full-name" name="full_name" placeholder="Nhập họ và tên người giao" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Số Điện Thoại:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại liên hệ" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Địa Chỉ:</label>
+                <input type="text" id="address" name="address" placeholder="Nhập địa chỉ giao/nhận xe" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Nhập địa chỉ email của bạn" required>
+            </div>
+            <div class="form-group">
+                <label for="car-documents">Tài liệu kèm theo(Ảnh/PDF):</label>
+                <input type="file" id="car-documents" name="car_documents" accept=".jpg, .jpeg, .png, .pdf" multiple>
+            </div>
+
+            <div class="form-group">
+                <label for="comment">Ghi chú / Yêu cầu đặc biệt:</label>
+                <textarea id="comment" name="comment" placeholder="Ví dụ: Xe cần kiểm tra gấp phanh đĩa trước..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn">GỬI YÊU CẦU</button>
+            </div>
+            </form>
+        </div>
+    </article>
+    <article class="process-column process-slider">
+        <h3>QUY TRÌNH GIAO NHẬN XE</h3>
+        
+        <div class="slider-container">
+            <div class="process-step active" data-step="1">
+                <h4><i class="fa-solid fa-paper-plane"></i> 1. GỬI YÊU CẦU</h4>
+                <div class="step-content">
+                    <div class="step-image-placeholder">
+                        <img src="../Assets/image/qt1.png" alt="Gửi yêu cầu">
+                    </div>
+                    <p>Khách hàng điền đầy đủ thông tin vào form bên cạnh, bao gồm Họ tên, Số điện thoại, Địa chỉ, và các tài liệu liên quan. Sau đó nhấn nút **GỬI YÊU CẦU**.</p>
+                    <p class="note">✅ **Lưu ý:** Đảm bảo SĐT và Địa chỉ chính xác để showroom liên hệ và lên lịch.</p>
+                </div>
+            </div>
+
+            <div class="process-step" data-step="2">
+                <h4><i class="fa-solid fa-clipboard-check"></i> 2. XÁC NHẬN ĐƠN</h4>
+                <div class="step-content">
+                    <div class="step-image-placeholder">
+                        <img src="/Assets/image/gt2.jpg" alt="Xác nhận đơn">
+                    </div>
+                    <p>Showroom sẽ gọi điện hoặc gửi email lại cho bạn trong vòng **30 phút** để xác nhận các thông tin đã gửi, thảo luận sơ bộ về tình trạng xe, và thống nhất **thời gian/địa điểm** giao nhận xe.</p>
+                </div>
+            </div>
+
+            <div class="process-step" data-step="3">
+                <h4><i class="fa-solid fa-truck-moving"></i> 3. TIẾP NHẬN TẠI CHỖ</h4>
+                <div class="step-content">
+                    <div class="step-image-placeholder">
+                        <img src="../Assets/image/qt3.jpg" alt="Tiếp nhận tại chỗ">
+                    </div>
+                    <p>Kỹ thuật viên của chúng tôi sẽ đến địa điểm hẹn. Họ sẽ tiến hành **kiểm tra sơ bộ** tình trạng bên ngoài và bên trong xe, ghi nhận các yêu cầu dịch vụ cụ thể.</p>
+                    <p class="note">🔑 **Quan trọng:** Bạn và Kỹ thuật viên sẽ cùng ký **Biên bản Giao nhận Tạm thời** để đảm bảo trách nhiệm.</p>
+                </div>
+            </div>
+
+            <div class="process-step" data-step="4">
+                <h4><i class="fa-solid fa-wrench"></i> 4. KIỂM TRA & BÁO GIÁ</h4>
+                <div class="step-content">
+                    <div class="step-image-placeholder">
+                        <img src="../Assets/image/qt4.jpg" alt="Kiểm tra và báo giá">
+                    </div>
+                    <p>Xe được đưa về showroom/xưởng: </p>
+                    <ul>
+                        <li>**Kỹ thuật:** Kiểm tra chi tiết bằng thiết bị chuyên dụng.</li>
+                        <li>**Pháp lý:** Rà soát giấy tờ xe, lịch sử bảo dưỡng (nếu có).</li>
+                    </ul>
+                    <p>Sau đó, chúng tôi gửi **Báo giá chi tiết** cho bạn phê duyệt trước khi tiến hành dịch vụ.</p>
+                </div>
+            </div>
+
+            <div class="process-step" data-step="5">
+                <h4><i class="fa-solid fa-handshake"></i> 5. HOÀN TẤT & THANH TOÁN</h4>
+                <div class="step-content">
+                    <div class="step-image-placeholder">
+                        <img src="../Assets/image/gt5.jpg" alt="Hoàn tất và thanh toán">
+                    </div>
+                    <p>Sau khi dịch vụ hoàn thành, xe sẽ được **vệ sinh** và bàn giao lại tại địa điểm đã hẹn. Bạn nghiệm thu chất lượng dịch vụ, tiến hành thanh toán và ký **Biên bản Nghiệm thu Cuối cùng**.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slider-controls">
+            <button id="prev-step" class="btn btn-slider" disabled>
+                <i class="fa-solid fa-circle-chevron-left"></i> Trước Đó
+            </button>
+            <span id="step-indicator">Bước 1 / 5</span>
+            <button id="next-step" class="btn btn-slider">
+                Tiếp Theo <i class="fa-solid fa-circle-chevron-right"></i>
+            </button>
+        </div>
+    </article>
+  </section>
+  <footer>
+    <div>
+      <h3>CÔNG TY CỔ PHẦN XE HƠI NHỎ </h3>
+      <img src="../../Assets/image/logoxe.jpg" alt="Logoxene"><br>
+      <div class="contact-line">
+        <i class="bi bi-geo-alt-fill"></i>
+        <p>Trụ sở : Số 3, Phường Láng Thượng ,Quận Đống Đa ,Hà Nội</p>
+      </div>
+      <div class="contact-line">
+        <i class="bi bi-envelope"></i>
+        <p>xehoinho03@email.com</p>
+      </div>
+      <div class="contact-line">
+        <i class="bi bi-telephone-fill"></i>
+        <p>0987.654.321</p>
+      </div>
+      <div class="contact-line small-text">
+        <p>Giấy phép sửa đổi, bổ sung Giấy phép ICP Số 4362/GP-TTĐT do Sở Thông tin và Truyền thông Hà Nội cấp ngày 20/10/2017</p>
+      </div>
+    </div>
+    <div>
+      <h3>VẤN ĐỀ PHÁP LÝ</h3>
+      <div class="legal">
+        <a href="#">Điều khoản mua hàng</a><br>
+        <a href="#">Quy định chính sách</a><br>
+        <a href="#">Câu hỏi thường gặp</a><br>
+        <a href="#">Liên hệ</a>
+      </div>
+    </div>
+    <div>
+      <h3>LIÊN HỆ VỚI CHÚNG TÔI:</h3><br>
+      <div>
+        <div class="contact-line ">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <p> Facebook</p>
+        </div>
+        <div class="contact-line">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <p>Twitter</p>
+        </div>
+        <div class="contact-line">
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <p>Youtube</p>
+        </div>
+    </div>
+    </div>
+  </footer>
+  </main>
+  <script src="service.js"></script>
+</body>
+</html>
